@@ -1,6 +1,7 @@
 # TCP / UDP IP Scanner (`pyipscan.py`)
 
 Ein grafischer IP-Scanner auf Basis von Python und Tkinter, mit dem IP-Bereiche (CIDR) auf einen bestimmten Port über **TCP**, **UDP** oder **beide Protokolle (`BOTH`)** geprüft werden können. Nach dem Scan werden gefundene Treffer – sofern im lokalen Subnetz ermittelbar – mit den zugehörigen MAC-Adressen aus der ARP-Tabelle angezeigt.
+ACHTUNG nur zum Scannen local angeschlossener Gateways und Webserver. 
 
 ---
 
